@@ -1,0 +1,46 @@
+{
+  "name": "pfunstore",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:signup": "playwright test tests/signup/signup.spec.ts --project=chromium --headed",
+    "test:verify": "playwright test tests/auth/verify_account_yopmail.spec.ts --project=chromium --headed",
+    "test:join_pool": "playwright test tests/general/login_join_random_pool.spec.ts",
+    "test:use_redeem_code": "playwright test tests/general/different_browser_login_redeemcode.spec.ts",
+    "dev": "next dev -p 4321 --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@faker-js/faker": "^10.0.0",
+    "@playwright/test": "^1.54.1",
+    "@tailwindcss/postcss": "^4",
+    "@types/feather-icons": "^4.29.4",
+    "@types/node": "^24.0.12",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.4",
+    "playwright": "^1.54.1",
+    "tailwindcss": "^4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@vitalets/google-translate-api": "^9.2.1",
+    "dotenv": "^17.2.2",
+    "faker": "^5.5.3",
+    "feather-icons": "^4.29.2",
+    "next": "15.5.4",
+    "node-fetch": "^3.3.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  }
+}

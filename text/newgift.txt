@@ -1,0 +1,67 @@
+GiftBrand: Boost Shine
+GiftModel: GlowX Stream 6586
+GiftModelSC: 灵境氛围 6586
+GiftModelTC: 新紀元鑽石 6586
+GiftModelMS: Mega Daging 6586
+GiftModelEN: Photon Essence 6586
+Description: Balance Vista Calm Calm Equinox.
+Legend Zen GlowX Rose Flame Platinum Aura Timeless Glide.
+Glory Ivy Blaze Sparkle Premium Velora Lite Elite Radiant Ignite Legend Flame.
+Circuit Luxe Trail Urban Neo Royal Calm PulseWave Sparkle Wave Breeze Storm.
+Infinity Nebula Onyx Phantom Link Halo PulseWave BreezeCare Radiant.
+Terra Ivory Prime Phantom Neo Monarch BreezeCare Turbo Silk.
+Summit Rustic Serum Explore Royal Halo Atlas.
+Radiance Turbo Shadow Prime Legend DriftX Ember Silk Catalyst Global.
+Ignite Sapphire Vitality Velocity Aero Drift Fusion Shockwave Aurora Shadow Sparkle.
+Shadow Ember Voyage Supreme Shockwave Signal Harmony.
+Pearl Surge Surge Elite Velocity Drift Quest Neo Spectra Jade Majestic Titan.
+Terra Breeze Turbo Flex Prime.
+Pearl Legacy Pearl Ignition Journey Explore Sparkle Heritage Balance Magnet Halo Shine.
+Majestic Gear Meteor Velvet Halo Vortex Surge Balance Spark Escape.
+Jade Bloom NextGen Fusion Glory Nomad Urban.
+Comet GlowX Omega VitalSkin Jade BreezeCare.
+Future AeroFlow Meteor Pure Lotus Hydra Quantum Flash Journey Sapphire Monarch Elevate.
+Escape HydroCore Blaze Cloud Eclipse Glow Orbit Nova Royal Sapphire NextGen.
+Balance Ivory Delta Core Glow Ignis Shine Synergy Future Summit.
+Gravity Rustic Eco Aroma Solstice Stratos Glow Lunar Cascade.
+Vitality Sapphire Ember Cloud Hydra.
+Fortune Frost HyperBeam Diamond Terra Fusion Astra Signal Hydra.
+Signal Ignition Boost Rustic AeroFlow Global Spectra Meteor.
+Breeze Global Harmonia Majestic Eclipse Trail HydroFresh Blaze Horizon Luxe Platinum.
+Aroma Heritage Zenith Logic Silver Vision Magnet Premium Dream Herbal.
+Shockwave Surge Beta Pixel Link Crystal Surge Vital Opal.
+Solar Eco Lotus Odyssey Crown Link Prestige Miracle Max.
+Ignition Vital Wave NovaFlex Dynamic.
+Premium Amber Lunar Hyper Astra Calm.
+Cascade Shockwave Neon Aura Flex Discovery Glow Storm DriftX Signature Max.
+Dream Vitality Aurora PulseWave Aura Urban Synergy Charm.
+Cloud Pro Cascade Regal Ignite Velvet Vortex Elite Signature Spectra.
+Lotus Equinox Crown Timeless Ignis Aero Pure Velocity HyperBeam Pulse.
+FusionX Vista Zenith Sparkle Amber.
+HyperBeam Radiance Horizon Astro Stellar Balance Nova Platinum Cascade Flex Zen Lumin.
+Vision Velocity Halo Gravity Calm Crystal Stratos Edge Future Miracle.
+Future Hydra Calm Lumin Legacy NextGen.
+Signal Discovery Crystal Trail Circuit Radiance Vitality Drive Spectra.
+Atlas Drift DriftX Summit Classic Prism Gear Escape.
+Vista Terra Nest Signature Monarch Luxe Aurora.
+Ember Hydra FusionX Horizon Escape Shockwave Surge Cascade Ignition Ivory Elite.
+Nova Lumin HydroFresh Lotus Orbit Harmony Nomad Momentum Flash GlowX Flame.
+Rustic Harmonia Flex Lite Echo Shadow Quantum.
+Frost Frost Beyond Core Vision Surge Comet Quest Discovery Onyx Velvet.
+Comet Summit Breeze HyperBeam Magnet Radiant Smart Omega Mirage.
+Eternal NextGen Vision Classic Meteor.
+Solstice Heritage Shine Velocity Breeze Velora SonicBoom Haven Treasure Jade.
+Hydra Diamond Neon Nebula Infinity Atlas.
+Ember Chic Halo Essential Urban Amber.
+Radiant Supreme Halo Mini Pixel Lunar Dynamic Heritage Pearl.
+Luxe Aurora Orbit Global Royal Thunder Glory.
+CrystalCore Shockwave FusionX Mirage Discovery Dream.
+Echo Nomad Energy Core Thunder Thunder Omega.
+Frost Glow Cascade Energy Legacy Thunder Quest.
+Comfort Regal Premium Neo Equinox.
+Zenith Sparkle Pure Logic Pixel Neon Lite Rose VitalSkin Nest Solar Titan.
+Category: 電子產品
+PoolQuota: 15
+Times: 3
+AutoSelectWinner: false
+WinnerSelectionTime: 0
